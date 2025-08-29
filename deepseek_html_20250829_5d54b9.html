@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertempuran Surabaya 10 November 1945 | Sejarah Kelas 12</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #e74c3c;
+            --accent: #3498db;
+            --light: #ecf0f1;
+            --dark: #2c3e50;
+            --success: #2ecc71;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+            background-attachment: fixed;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: rgba(44, 62, 80, 0.9);
+            color: white;
+            padding: 1.5rem;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .nav-tabs {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+            gap: 10px;
+        }
+        
+        .tab-btn {
+            background: rgba(255, 255, 255, 0.9);
+            border: none;
+            padding: 12px 24px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        .tab-btn:hover {
+            background: var(--accent);
+            color: white;
+            transform: translateY(-3px);
+        }
+        
+        .tab-btn.active {
+            background: var(--secondary);
+            color: white;
+        }
+        
+        .content-section {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 2rem;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+            display: none;
+        }
+        
+        .content-section.active {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        h2 {
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 3px solid var(--secondary);
+        }
+        
+        h3 {
+            color: var(--dark);
+            margin: 1.5rem 0 1rem;
+        }
+        
+        .hero {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        .hero img {
+            max-width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .caption {
+            font-style: italic;
+            margin-top: 0.5rem;
+            opacity: 0.7;
+            text-align: center;
+        }
+        
+        .timeline {
+            position: relative;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 6px;
+            background-color: var(--primary);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -3px;
+        }
+        
+        .timeline-item {
+            padding: 10px 40px;
+            position: relative;
+            width: 50%;
+            box-sizing: border-box;
+        }
+        
+        .timeline-item:nth-child(odd) {
+            left: 0;
+        }
+        
+        .timeline-item:nth-child(even) {
+            left: 50%;
+        }
+        
+        .timeline-content {
+            padding: 20px;
+            background-color: white;
+            position: relative;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        
+        .timeline-content:hover {
+            transform: translateY(-5px);
+        }
+        
+        .timeline-content h3 {
+            color: var(--secondary);
+            margin-top: 0;
+        }
+        
+        .battle-map {
+            width: 100%;
+            height: 450px;
+            background-color: #e9ecef;
+            border-radius: 10px;
+            position: relative;
+            overflow: hidden;
+            margin: 2rem 0;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"><rect width="100%" height="100%" fill="%23f8f9fa"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Arial" font-size="24" fill="%236c757d">Peta Strategi Pertempuran Surabaya</text></svg>');
+        }
+        
+        .map-marker {
+            position: absolute;
+            width: 24px;
+            height: 24px;
+            background-color: var(--secondary);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            cursor: pointer;
+            box-shadow: 0 0 0 0 rgba(231, 76, 60, 0.7);
+            animation: pulse 2s infinite;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 14px;
+        }
+        
+        @keyframes pulse {
+            0% {
+                transform: translate(-50%, -50%) scale(0.95);
+                box-shadow: 0 0 0 0 rgba(231, 76, 60, 0.7);
+            }
+            
+            70% {
+                transform: translate(-50%, -50%) scale(1);
+                box-shadow: 0 0 0 12px rgba(231, 76, 60, 0);
+            }
+            
+            100% {
+                transform: translate(-50%, -50%) scale(0.95);
+                box-shadow: 0 0 0 0 rgba(231, 76, 60, 0);
+            }
+        }
+        
+        .quiz-container {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            margin: 2rem 0;
+        }
+        
+        .quiz-header {
+            padding: 2rem;
+            background: var(--primary);
+            color: white;
+        }
+        
+        .quiz-question {
+            padding: 1rem;
+            text-align: center;
+            margin: 0;
+            font-size: 1.3rem;
+        }
+        
+        .quiz-options {
+            list-style-type: none;
+            padding: 1rem 2rem;
+        }
+        
+        .quiz-options li {
+            font-size: 1.1rem;
+            margin: 1rem 0;
+            padding: 1rem;
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .quiz-options li:hover {
+            background-color: #e9ecef;
+            transform: translateX(5px);
+        }
+        
+        .quiz-submit {
+            background-color: var(--accent);
+            color: white;
+            border: none;
+            display: block;
+            width: 100%;
+            cursor: pointer;
+            font-size: 1.2rem;
+            padding: 1.2rem;
+            transition: background-color 0.3s;
+        }
+        
+        .quiz-submit:hover {
+            background-color: #2980b9;
+        }
+        
+        .result-container {
+            text-align: center;
+            padding: 2rem;
+        }
+        
+        .score-display {
+            font-size: 2rem;
+            color: var(--primary);
+            margin: 1rem 0;
+        }
+        
+        .quote {
+            background: #f8f9fa;
+            border-left: 5px solid var(--secondary);
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            font-style: italic;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .figure-card {
+            background: white;
+            border-radius: 10px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        
+        .figure-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--accent);
+        }
+        
+        footer {
+            background: rgba(44, 62, 80, 0.9);
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-top: 2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .timeline::after {
+                left: 31px;
+            }
+            
+            .timeline-item {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+            }
+            
+            .timeline-item:nth-child(even) {
+                left: 0;
+            }
+            
+            .nav-tabs {
+                flex-direction: column;
+            }
+            
+            .figure-card {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-monument"></i> Pertempuran Surabaya</h1>
+            <p>10 November 1945 - Simbol Perlawanan Heroik Rakyat Indonesia</p>
+        </header>
+        
+        <div class="nav-tabs">
+            <button class="tab-btn active" onclick="showSection('overview')">
+                <i class="fas fa-home"></i> Overview
+            </button>
+            <button class="tab-btn" onclick="showSection('chronology')">
+                <i class="fas fa-history"></i> Kronologi
+            </button>
+            <button class="tab-btn" onclick="showSection('strategy')">
+                <i class="fas fa-chess"></i> Strategi
+            </button>
+            <button class="tab-btn" onclick="showSection('figures')">
+                <i class="fas fa-users"></i> Tokoh
+            </button>
+            <button class="tab-btn" onclick="showSection('impact')">
+                <i class="fas fa-balance-scale"></i> Dampak
+            </button>
+            <button class="tab-btn" onclick="showSection('quiz')">
+                <i class="fas fa-question-circle"></i> Kuis
+            </button>
+        </div>
+        
+        <!-- Overview Section -->
+        <section id="overview" class="content-section active">
+            <h2><i class="fas fa-info-circle"></i> Overview Pertempuran Surabaya</h2>
+            
+            <div class="hero">
+                <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='400' viewBox='0 0 800 400'><rect width='800' height='400' fill='%23c23616'/><text x='400' y='200' font-family='Arial' font-size='40' fill='white' text-anchor='middle' dominant-baseline='middle'>Gambar Ilustrasi Pertempuran Surabaya</text><text x='400' y='250' font-family='Arial' font-size='20' fill='white' text-anchor='middle' dominant-baseline='middle'>10 November 1945 - Peringatan Hari Pahlawan</text></svg>" alt="Ilustrasi Pertempuran Surabaya">
+                <p class="caption">Illustrasi pertempuran antara arek-arek Suroboyo melawan tentara Sekutu</p>
+            </div>
+            
+            <p>Pertempuran Surabaya merupakan pertempuran besar antara tentara Indonesia dan pasukan Britania Raya yang terjadi pada 10 November 1945 di Surabaya. Pertempuran ini adalah pertempuran pertama pasukan Indonesia dengan pasukan asing setelah Proklamasi Kemerdekaan Indonesia dan satu pertempuran terbesar dan terberat dalam sejarah Revolusi Nasional Indonesia yang menjadi simbol nasional atas perlawanan Indonesia terhadap kolonialisme.</p>
+            
+            <div class="quote">
+                "Selama banteng-banteng Indonesia masih mempunyai darah merah yang dapat membikin secarik kain putih menjadi merah dan putih, maka selama itu tidak akan kita mau menyerah kepada siapapun juga."
+                <br>- Bung Tomo, 9 November 1945
+            </div>
+            
+            <h3>Latar Belakang</h3>
+            <p>Setelah kekalahan Jepang dalam Perang Dunia II, pasukan Sekutu mendarat di Surabaya pada 25 Oktober 1945 dengan dalih melucuti senjata tentara Jepang dan memulangkannya. Namun, kedatangan Sekutu yang diboncengi oleh NICA (Netherlands Indies Civil Administration) justru memicu kemarahan rakyat Indonesia yang baru saja memproklamirkan kemerdekaannya.</p>
+            
+            <h3>Insiden Hotel Yamato</h3>
+            <p>Pada 19 September 1945, sekelompok orang Belanda mengibarkan bendera Belanda (Merah-Putih-Biru) di atas Hotel Yamato. Hal ini memicu kemarahan arek-arek Suroboyo yang kemudian menyerbu hotel dan merobek bagian biru bendera tersebut sehingga menjadi bendera Indonesia (Merah-Putih). Insiden ini semakin memanaskan situasi di Surabaya.</p>
+        </section>
+        
+        <!-- Chronology Section -->
+        <section id="chronology" class="content-section">
+            <h2><i class="fas fa-history"></i> Kronologi Pertempuran Surabaya</h2>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>25 Oktober 1945</h3>
+                        <p>Pasukan Sekutu mendarat di Surabaya dengan dalih melucuti senjata tentara Jepang.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>27 Oktober 1945</h3>
+                        <p>Pesawat Sekutu menyebarkan pamflet yang memerintahkan rakyat Surabaya menyerahkan senjata.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>28-30 Oktober 1945</h3>
+                        <p>Pertempuran pertama antara rakyat Surabaya melawan pasukan Sekutu.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>30 Oktober 1945</h3>
+                        <p>Brigadir Jenderal Mallaby tewas dalam pertempuran di sekitar Jembatan Merah.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>9 November 1945</h3>
+                        <p>Sekutu mengeluarkan ultimatum agar rakyat Surabaya menyerahkan senjata sebelum jam 18.00.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>10 November 1945</h3>
+                        <p>Pertempuran besar meletus setelah ultimatum Sekutu diabaikan oleh rakyat Surabaya.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <h3>Ultimatum 9 November 1945</h3>
+            <p>Setelah kematian Brigadir Jenderal Mallaby, Mayor Jenderal Robert Mansergh mengeluarkan ultimatum yang isinya memerintahkan semua pimpinan dan orang Indonesia yang bersenjata harus melapor dan meletakkan senjatanya di tempat yang ditentukan. Ultimatum ini juga mengancam akan menggempur Kota Surabaya dari darat, laut, dan udara jika orang Indonesia tidak menaati perintah ini.</p>
+            
+            <p>Ultimatum ini ditolak mentah-mentah oleh rakyat Surabaya. Bung Tomo melalui siaran radionya membakar semangat rakyat untuk melawan ancaman Sekutu. Pada pagi hari 10 November 1945, Sekutu mulai melancarkan serangan besar-besaran.</p>
+        </section>
+        
+        <!-- Strategy Section -->
+        <section id="strategy" class="content-section">
+            <h2><i class="fas fa-chess"></i> Strategi Pertempuran</h2>
+            
+            <div class="battle-map">
+                <div class="map-marker" style="top: 30%; left: 40%;" title="Jembatan Merah"><i class="fas fa-fighter-jet"></i></div>
+                <div class="map-marker" style="top: 50%; left: 60%;" title="Pertahanan Utara"><i class="fas fa-fort-awesome"></i></div>
+                <div class="map-marker" style="top: 70%; left: 35%;" title="Pertahanan Selatan"><i class="fas fa-fort-awesome"></i></div>
+                <div class="map-marker" style="top: 45%; left: 25%;" title="Markas Bung Tomo"><i class="fas fa-microphone"></i></div>
+            </div>
+            
+            <h3>Strategi Pasukan Indonesia</h3>
+            <p>Arek-arek Suroboyo menggunakan taktik perang gerilya dan perlawanan rakyat total. Beberapa strategi yang digunakan:</p>
+            <ul>
+                <li>Membangun barikade dan rintangan di jalan-jalan utama</li>
+                <li>Menggunakan taktik hit-and-run dari gedung ke gedung</li>
+                <li>Memanfaatkan pengetahuan medan lokal untuk menyergap musuh</li>
+                <li>Menggunakan senjata sederhana dan hasil rampasan dari Jepang</li>
+                <li>Membangun semangat juang melalui siaran radio oleh Bung Tomo</li>
+            </ul>
+            
+            <h3>Strategi Pasukan Sekutu</h3>
+            <p>Pasukan Sekutu menggunakan strategi perang modern dengan kekuatan penuh:</p>
+            <ul>
+                <li>Serangan dari darat dengan tank dan kendaraan lapis baja</li>
+                <li>Serangan dari laut dengan kapal perang yang membombardir pantai</li>
+                <li>Serangan dari udara dengan pesawat tempur dan bomber</li>
+                <li>Penerjunan pasukan parasut di titik-titik strategis</li>
+                <li>Penggunaan intelijen untuk mengidentifikasi markas pejuang</li>
+            </ul>
+            
+            <h3>Keunggulan dan Kelemahan</h3>
+            <p>Meskipun kalah dalam persenjataan, pasukan Indonesia memiliki keunggulan dalam semangat juang dan pengetahuan medan. Sementara Sekutu memiliki teknologi militer yang unggul tetapi kurang familiar dengan medan pertempuran di Surabaya.</p>
+        </section>
+        
+        <!-- Figures Section -->
+        <section id="figures" class="content-section">
+            <h2><i class="fas fa-users"></i> Tokoh Penting Pertempuran Surabaya</h2>
+            
+            <div class="figure-card">
+                <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='%233498db'/><text x='50' y='55' font-family='Arial' font-size='20' fill='white' text-anchor='middle'>BT</text></svg>" alt="Bung Tomo" class="figure-img">
+                <div>
+                    <h3>Bung Tomo (Sutomo)</h3>
+                    <p>Tokoh pengobar semangat juang rakyat Surabaya melalui siaran radio. Pidatonya yang berapi-api mampu membangkitkan semangat arek-arek Suroboyo untuk melawan Sekutu.</p>
+                </div>
+            </div>
+            
+            <div class="figure-card">
+                <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='%23e74c3c'/><text x='50' y='55' font-family='Arial' font-size='20' fill='white' text-anchor='middle'>SM</text></svg>" alt="Soengkono" class="figure-img">
+                <div>
+                    <h3>Soengkono</h3>
+                    <p>Komandan Tentara Keamanan Rakyat (TKR) di Surabaya yang memimpin pertahanan arek-arek Suroboyo melawan serangan Sekutu.</p>
+                </div>
+            </div>
+            
+            <div class="figure-card">
+                <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='%232ecc71'/><text x='50' y='55' font-family='Arial' font-size='20' fill='white' text-anchor='middle'>RM</text></svg>" alt="Brigjen Mallaby" class="figure-img">
+                <div>
+                    <h3>Brigadir Jenderal Mallaby</h3>
+                    <p>Pimpinan pasukan Sekutu di Surabaya yang tewas dalam baku tembak di sekitar Jembatan Merah pada 30 Oktober 1945. Kematiannya memicu kemarahan Inggris dan mengeluarkan ultimatum.</p>
+                </div>
+            </div>
+            
+            <div class="figure-card">
+                <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='%23f39c12'/><text x='50' y='55' font-family='Arial' font-size='20' fill='white' text-anchor='middle'>MS</text></svg>" alt="Mayjen Mansergh" class="figure-img">
+                <div>
+                    <h3>Mayor Jenderal Robert Mansergh</h3>
+                    <p>Pengganti Mallaby yang mengeluarkan ultimatum kepada rakyat Surabaya untuk menyerahkan senjata dan kemudian memimpin serangan besar-besaran pada 10 November 1945.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Impact Section -->
+        <section id="impact" class="content-section">
+            <h2><i class="fas fa-balance-scale"></i> Dampak dan Signifikansi</h2>
+            
+            <h3>Dampak Langsung</h3>
+            <p>Pertempuran Surabaya mengakibatkan ribuan korban jiwa di pihak Indonesia dan ratusan di pihak Sekutu. Kota Surabaya mengalami kerusakan parah akibat bombardir dari darat, laut, dan udara.</p>
+            
+            <h3>Dampak Politik</h3>
+            <p>Pertempuran ini membuka mata dunia internasional bahwa bangsa Indonesia serius mempertahankan kemerdekaannya. Dukungan internasional mulai mengalir untuk perjuangan kemerdekaan Indonesia.</p>
+            
+            <h3>Dampak Psikologis</h3>
+            <p>Pertempuran Surabaya menjadi simbol perlawanan dan membangkitkan semangat perjuangan di seluruh wilayah Indonesia. Perlawanan rakyat Surabaya menginspirasi daerah-daerah lain untuk terus melawan kembalinya penjajahan.</p>
+            
+            <h3>Penetapan Hari Pahlawan</h3>
+            <p>Untuk mengenang peristiwa heroik ini, pemerintah Indonesia menetapkan tanggal 10 November sebagai Hari Pahlawan melalui Keppres No. 316 Tahun 1959.</p>
+            
+            <div class="quote">
+                "Pertempuran Surabaya tidak hanya sekadar peristiwa lokal, tetapi telah menjadi simbol nasional yang merepresentasikan keberanian, patriotisme, dan harga diri bangsa Indonesia."
+                <br>- Sejarawan Indonesia
+            </div>
+            
+            <h3>Pelajaran dari Pertempuran Surabaya</h3>
+            <p>Pertempuran Surabaya mengajarkan tentang pentingnya persatuan, semangat pantang menyerah, dan keberanian dalam membela kebenaran dan keadilan. Nilai-nilai ini tetap relevan untuk generasi muda Indonesia masa kini.</p>
+        </section>
+        
+        <!-- Quiz Section -->
+        <section id="quiz" class="content-section">
+            <h2><i class="fas fa-question-circle"></i> Kuis Evaluasi Pemahaman</h2>
+            
+            <div class="quiz-container">
+                <div class="quiz-header">
+                    <h3>Uji pemahaman Anda tentang Pertempuran Surabaya</h3>
+                </div>
+                
+                <div id="quiz-content">
+                    <h3 class="quiz-question" id="question">Pertanyaan akan muncul di sini</h3>
+                    <ul class="quiz-options" id="options">
+                        <!-- Opsi jawaban akan diisi oleh JavaScript -->
+                    </ul>
+                    <button class="quiz-submit" onclick="submitAnswer()">Submit Jawaban</button>
+                </div>
+                
+                <div id="quiz-result" class="result-container" style="display: none;">
+                    <h3>Hasil Kuis</h3>
+                    <div class="score-display" id="score">Skor: 0/5</div>
+                    <p id="result-message"></p>
+                    <button class="btn quiz-submit" onclick="resetQuiz()">Ulangi Kuis</button>
+                </div>
+            </div>
+            
+            <h3>Pentingnya Memahami Sejarah Perjuangan</h3>
+            <p>Dengan memahami peristiwa-peristiwa heroik seperti Pertempuran Surabaya, kita dapat menghargai perjuangan para pahlawan dan meneladani nilai-nilai kepahlawanan dalam kehidupan sehari-hari. Sejarah bukan hanya untuk dikenang, tetapi juga untuk diambil pelajaran dan inspirasinya.</p>
+        </section>
+        
+        <footer>
+            <p>Media Pembelajaran Interaktif - Pertempuran Surabaya 10 November 1945</p>
+            <p>Materi Sejarah Indonesia Kelas 12 | © 2023</p>
+        </footer>
+    </div>
+
+    <script>
+        // Fungsi untuk menampilkan section tertentu
+        function showSection(sectionId) {
+            // Sembunyikan semua section
+            document.querySelectorAll('.content-section').forEach(section => {
+                section.classList.remove('active');
+            });
+            
+            // Tampilkan section yang dipilih
+            document.getElementById(sectionId).classList.add('active');
+            
+            // Update tab button active state
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            event.currentTarget.classList.add('active');
+        }
+        
+        // Data kuis
+        const quizQuestions = [
+            {
+                question: "Siapa tokoh yang terkenal dengan pidato pembakar semangat dalam Pertempuran Surabaya?",
+                options: ["Bung Tomo", "Soengkono", "Soedirman", "A.H. Nasution"],
+                answer: 0
+            },
+            {
+                question: "Apa yang menjadi pemicu langsung meletusnya Pertempuran Surabaya 10 November 1945?",
+                options: [
+                    "Kedatangan pasukan Sekutu di Surabaya",
+                    "Ultimatum Sekutu untuk menyerahkan senjata",
+                    "Insiden perobekan bendera di Hotel Yamato",
+                    "Kematian Brigadir Jenderal Mallaby"
+                ],
+                answer: 1
+            },
+            {
+                question: "Siapakah pemimpin pasukan Sekutu yang tewas dalam pertempuran di Surabaya?",
+                options: [
+                    "Mayor Jenderal Robert Mansergh",
+                    "Brigadir Jenderal Mallaby",
+                    "Jenderal Douglas MacArthur",
+                    "Laksamana Lord Mountbatten"
+                ],
+                answer: 1
+            },
+            {
+                question: "Tanggal 10 November diperingati sebagai hari apa di Indonesia?",
+                options: [
+                    "Hari Kemerdekaan",
+                    "Hari Pahlawan",
+                    "Hari Kebangkitan Nasional",
+                    "Hari Kesaktian Pancasila"
+                ],
+                answer: 1
+            },
+            {
+                question: "Apa strategi utama yang digunakan arek-arek Suroboyo dalam pertempuran?",
+                options: [
+                    "Serangan frontal terbuka",
+                    "Perang gerilya dan perlawanan rakyat",
+                    "Perundingan diplomatik",
+                    "Penarikan pasukan dari kota"
+                ],
+                answer: 1
+            }
+        ];
+        
+        let currentQuestion = 0;
+        let score = 0;
+        
+        // Fungsi untuk memuat pertanyaan kuis
+        function loadQuestion() {
+            const questionElement = document.getElementById('question');
+            const optionsElement = document.getElementById('options');
+            
+            questionElement.textContent = quizQuestions[currentQuestion].question;
+            optionsElement.innerHTML = '';
+            
+            quizQuestions[currentQuestion].options.forEach((option, index) => {
+                const li = document.createElement('li');
+                li.textContent = option;
+                li.setAttribute('data-index', index);
+                li.onclick = function() {
+                    selectOption(this);
+                };
+                optionsElement.appendChild(li);
+            });
+            
+            document.getElementById('quiz-content').style.display = 'block';
+            document.getElementById('quiz-result').style.display = 'none';
+        }
+        
+        // Fungsi untuk memilih opsi jawaban
+        function selectOption(element) {
+            // Hapus seleksi sebelumnya
+            document.querySelectorAll('#options li').forEach(li => {
+                li.style.backgroundColor = '#f8f9fa';
+            });
+            
+            // Tandai opsi yang dipilih
+            element.style.backgroundColor = '#cce5ff';
+            element.setAttribute('data-selected', 'true');
+        }
+        
+        // Fungsi untuk submit jawaban
+        function submitAnswer() {
+            const selectedOption = document.querySelector('#options li[data-selected="true"]');
+            
+            if (!selectedOption) {
+                alert('Pilih jawaban terlebih dahulu!');
+                return;
+            }
+            
+            const selectedIndex = parseInt(selectedOption.getAttribute('data-index'));
+            
+            if (selectedIndex === quizQuestions[currentQuestion].answer) {
+                score++;
+            }
+            
+            currentQuestion++;
+            
+            if (currentQuestion < quizQuestions.length) {
+                loadQuestion();
+            } else {
+                showResult();
+            }
+        }
+        
+        // Fungsi untuk menampilkan hasil kuis
+        function showResult() {
+            document.getElementById('quiz-content').style.display = 'none';
+            document.getElementById('quiz-result').style.display = 'block';
+            
+            const scoreElement = document.getElementById('score');
+            const resultMessage = document.getElementById('result-message');
+            
+            scoreElement.textContent = `Skor: ${score}/${quizQuestions.length}`;
+            
+            if (score >= 4) {
+                resultMessage.textContent = 'Luar biasa! Anda menguasai materi Pertempuran Surabaya dengan baik.';
+            } else if (score >= 2) {
+                resultMessage.textContent = 'Bagus! Namun Anda perlu mempelajari kembali beberapa bagian.';
+            } else {
+                resultMessage.textContent = 'Anda perlu mempelajari kembali materi Pertempuran Surabaya.';
+            }
+        }
+        
+        // Fungsi untuk mereset kuis
+        function resetQuiz() {
+            currentQuestion = 0;
+            score = 0;
+            loadQuestion();
+        }
+        
+        // Inisialisasi kuis saat halaman dimuat
+        window.onload = function() {
+            loadQuestion();
+            
+            // Tambahkan event listener untuk timeline items
+            document.querySelectorAll('.timeline-content').forEach(item => {
+                item.addEventListener('click', function() {
+                    alert('Klik pada item timeline untuk melihat detail peristiwa. Fitur lengkap akan tersedia dalam versi update.');
+                });
+            });
+            
+            // Tambahkan event listener untuk map markers
+            document.querySelectorAll('.map-marker').forEach(marker => {
+                marker.addEventListener('click', function() {
+                    alert('Klik pada marker peta untuk melihat informasi lokasi pertempuran. Fitur lengkap akan tersedia dalam versi update.');
+                });
+            });
+        };
+    </script>
+</body>
+</html>
